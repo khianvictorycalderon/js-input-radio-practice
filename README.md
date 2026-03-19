@@ -1,0 +1,1 @@
+A simple pactice of JavaScript `<radio>` input.
